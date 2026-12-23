@@ -1,0 +1,4 @@
+
+const cursor=document.getElementById('cursor');if(matchMedia('(pointer:fine)').matches){addEventListener('mousemove',e=>{cursor.style.left=e.clientX+'px';cursor.style.top=e.clientY+'px'});document.querySelectorAll('a,button').forEach(x=>{x.onmouseenter=()=>cursor.classList.add('big');x.onmouseleave=()=>cursor.classList.remove('big')})}else cursor.style.display='none';
+const nav=document.getElementById('nav'),menu=document.getElementById('menu');menu.onclick=()=>{nav.classList.toggle('open');menu.textContent=nav.classList.contains('open')?'CLOSE −':'MENU +'};nav.querySelectorAll('a').forEach(a=>a.onclick=()=>{nav.classList.remove('open');menu.textContent='MENU +'});
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(x=>obs.observe(x));

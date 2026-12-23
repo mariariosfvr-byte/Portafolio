@@ -1,0 +1,6 @@
+PORTAFOLIO CON SUBPÁGINAS
+Abre index.html con Live Server. Cada tarjeta enlaza a un HTML independiente dentro de proyectos/.
+Edita los textos directamente en proyectos/nombre.html.
+Guarda imágenes, GIF y videos en assets/proyectos/nombre/.
+En cada HTML hay ejemplos comentados de portada, galería, GIF y video: elimina <!-- y --> de los bloques que quieras mostrar y ajusta los nombres de archivo.
+No necesitas JavaScript para el contenido de los proyectos.

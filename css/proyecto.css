@@ -1,0 +1,256 @@
+/* Project-specific accent can be changed on each body */
+.detail{
+--accent:var(--red);
+cursor:auto;
+background:var(--bg);
+color:var(--paper)
+}
+
+.detail header{
+position:relative;
+height:72px;
+border-bottom:2px solid var(--paper);
+background:var(--bg)
+}
+
+.detail header .cta{
+border:0;
+padding:10px 0
+}
+
+.detail main{
+padding:0;
+max-width:none;
+margin:0
+}
+
+.case-top{
+padding:28px 5vw 0;
+overflow:hidden
+}
+
+.case-strip{
+display:flex;
+justify-content:space-between;
+gap:12px;
+border-bottom:1px solid var(--paper);
+padding-bottom:14px;
+font:11px var(--mono);
+text-transform:uppercase
+}
+
+.case-strip span:last-child{
+color:var(--accent)
+}
+
+.detail-title{
+font:clamp(62px,12.5vw,200px)/.82 var(--display);
+letter-spacing:-.085em;
+text-transform:uppercase;
+margin:38px 0 20px;
+overflow-wrap:anywhere
+}
+
+.detail-meta{
+font:12px var(--mono);
+text-transform:uppercase;
+margin:0 0 28px;
+color:var(--paper)
+}
+
+.case-cover{
+margin:0 5vw 0;
+min-height:clamp(240px,42vw,620px);
+border:2px solid var(--paper);
+background:repeating-linear-gradient(135deg,transparent 0 30px,#ffffff09 30px 31px),var(--accent);
+position:relative;
+display:grid;
+place-items:center;
+overflow:hidden
+}
+
+.case-cover img,.case-cover video{
+width:100%;
+height:100%;
+position:absolute;
+inset:0;
+object-fit:cover
+}
+
+.cover-placeholder{
+font:clamp(30px,6vw,90px)/.9 var(--display);
+text-transform:uppercase;
+color:var(--bg);
+text-align:center;
+transform:rotate(-5deg)
+}
+
+.case-band{
+margin-top:40px;
+background:var(--accent);
+color:var(--bg);
+padding:14px 5vw;
+font:clamp(18px,3vw,42px)/1 var(--display);
+text-transform:uppercase;
+overflow:hidden;
+white-space:nowrap
+}
+
+.case-section{
+padding:clamp(38px,7vw,105px) 5vw;
+border-bottom:1px solid var(--line);
+display:grid;
+grid-template-columns:minmax(100px,1fr) minmax(0,2.4fr);
+gap:3vw
+}
+
+.case-label{
+font:12px var(--mono);
+text-transform:uppercase;
+color:var(--accent)
+}
+
+.case-section h2{
+font:clamp(38px,6vw,95px)/.9 var(--display);
+letter-spacing:-.07em;
+text-transform:uppercase;
+margin:0 0 20px
+}
+
+.case-section p{
+font-size:clamp(17px,2vw,27px);
+line-height:1.45;
+max-width:780px;
+margin:0;
+color:#d4d0c9
+}
+
+.case-facts{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+margin:0 5vw;
+border-left:1px solid var(--line)
+}
+
+.case-facts div{
+padding:18px;
+border:1px solid var(--line);
+border-left:0
+}
+
+.case-facts small{
+display:block;
+color:var(--accent);
+font:10px var(--mono);
+text-transform:uppercase;
+margin-bottom:8px
+}
+
+.case-facts strong{
+font:15px var(--body)
+}
+
+.case-gallery{
+padding:35px 5vw 65px;
+display:grid;
+grid-template-columns:repeat(12,1fr);
+gap:16px
+}
+
+.case-gallery figure{
+margin:0;
+grid-column:span 6;
+border:1px solid var(--line);
+background:#191919;
+min-width:0
+}
+
+.case-gallery figure.wide{
+grid-column:1/-1
+}
+
+.case-gallery figure.offset{
+grid-column:3/-1
+}
+
+.case-gallery img,.case-gallery video{
+display:block;
+width:100%;
+height:auto
+}
+
+.case-gallery figcaption{
+padding:10px;
+font:11px var(--mono);
+color:#aaa
+}
+
+.case-gallery .sample{
+min-height:180px;
+display:grid;
+place-items:center;
+background:repeating-linear-gradient(45deg,#222 0 12px,#292929 12px 13px);
+font:12px var(--mono);
+color:#aaa
+}
+
+.case-next{
+background:var(--accent);
+color:var(--bg);
+padding:32px 5vw;
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:20px
+}
+
+.case-next a{
+font:clamp(20px,4vw,60px)/1 var(--display);
+text-transform:uppercase
+}
+
+.case-next a:hover{
+text-decoration:underline
+}
+
+.case-next small{
+font:11px var(--mono)
+}
+
+@media(max-width:760px){
+    .detail header{
+    height:62px
+    }
+
+    .case-section{
+    grid-template-columns:1fr;
+    gap:16px
+    }
+
+    .case-facts{
+    grid-template-columns:1fr
+    }
+
+    .case-gallery figure,.case-gallery figure.offset{
+    grid-column:1/-1
+    }
+
+    .case-next{
+    align-items:start;
+    flex-direction:column
+    }
+
+    .detail-title{
+    font-size:clamp(52px,13vw,100px)
+    }
+
+    .case-strip{
+    font-size:9px
+    }
+
+    .case-cover{
+    min-height:220px
+    }
+
+}
+

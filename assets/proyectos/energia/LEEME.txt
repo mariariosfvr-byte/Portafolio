@@ -1,0 +1,1 @@
+Coloca aquí las imágenes, GIF y videos de este proyecto. Usa las rutas en js/proyectos.js.
