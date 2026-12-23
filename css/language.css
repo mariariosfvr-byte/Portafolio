@@ -1,0 +1,17 @@
+
+.language-toggle {
+  background: transparent; color: inherit; border: 1px solid currentColor;
+  border-radius: 0; padding: 9px 12px; font: 12px 'DM Mono', monospace;
+  letter-spacing: .06em; cursor: pointer; flex: 0 0 auto;
+}
+.language-toggle:hover, .language-toggle:focus-visible {
+  background: #c6ff4d; color: #101010; border-color: #c6ff4d;
+}
+.kitten-header { grid-template-columns: 1fr 1fr auto auto !important; gap: 12px; }
+@media(max-width:760px) {
+  header:has(.language-toggle) { gap: 12px; }
+  header:has(#menu) .language-toggle { margin-left: auto; }
+  .kitten-header { grid-template-columns: auto 1fr auto !important; }
+  .kitten-header .header-note { display: none; }
+  .kitten-header .back-link { justify-self: end; }
+}

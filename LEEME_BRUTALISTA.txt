@@ -1,6 +1,0 @@
-SUBPÁGINAS BRUTALISTAS
-Abre index.html con Live Server. La página principal conserva su diseño.
-Cada archivo proyectos/*.html es independiente. Edita títulos, textos y ficha directamente.
-Guarda medios en assets/proyectos/<proyecto>/. Sustituye cover-placeholder por img o video y los bloques sample por figure. Los ejemplos están comentados en cada HTML.
-CSS compartido: css/proyecto.css. Cambia --accent en el body para el color de cada proyecto.
-Los textos y medios son marcadores de posición, no contenido final.

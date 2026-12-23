@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#00a99d">
+<title>US3 / Vinyl Studies — MF.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/styles.css"><link rel="stylesheet" href="../css/vinyls.css">
+<link rel="stylesheet" href="../css/language.css"></head>
+<body class="vinyl-case">
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<header><a class="brand" href="../index.html#home">MF<b>.</b></a><a class="cta" href="../index.html#work">← Proyectos</a></header>
+<main>
+<section class="vinyl-hero">
+  <div class="vinyl-kicker"><span>06 / DISEÑO GRÁFICO + EMPAQUE</span><span>EXPLORACIÓN PERSONAL — FANMADE</span></div>
+  <div class="vinyl-title"><h1>US<span>3</span></h1><div class="title-side">VINYL<br>STUDIES<br><b>2026 / MF.</b></div></div>
+  <div class="cover-frame"><img src="../assets/proyectos/vinyls/cover-us3.jpg" alt="US3 fanmade vinyl project cover"></div>
+  <div class="vinyl-stamp">SOUND<br>IN<br>COLOR ✳</div>
+  <div class="vinyl-bottom"><span>JAZZ × HIP-HOP × EXPERIMENTO VISUAL</span><span>DESLIZA PARA EXPLORAR ↓</span></div>
+</section>
+
+<div class="vinyl-marquee"><div>SENSACIÓN ANALÓGICA ✳ JUEGO DIGITAL ✳ DISEÑO DE DISCOS ✳ US3 ✳ SENSACIÓN ANALÓGICA ✳ JUEGO DIGITAL ✳ DISEÑO DE DISCOS ✳ US3 ✳</div></div>
+
+<section class="vinyl-intro">
+ <div class="v-label">01 / EL CONCEPTO</div>
+ <div class="v-intro-copy"><h2>TRANSLATING<br>SOUND INTO<br><i>FORMAS.</i></h2>
+ <p>Este proyecto explora la traducción visual del sonido a través del universo musical de US3. Al combinar lenguajes analógicos y digitales, la propuesta reinterpreta la relación entre el jazz y el hip-hop mediante tres direcciones visuales que convergen en la experimentación y el ritmo.</p>
+ <p class="v-note">Una exploración de diseño hecha por fans y sin carácter oficial.</p></div>
+</section>
+
+<section class="vinyl-directions">
+ <div class="v-section-head"><span>02 / TRES DIRECCIONES VISUALES</span><span>01—03</span></div>
+ <article class="vinyl-piece piece-one"><div class="piece-number">01</div><div class="piece-image"><img src="../assets/proyectos/vinyls/vinyl-01.png" alt="Vinyl artwork direction one" loading="lazy"></div><div class="piece-caption"><h2>LAYERS<br>OF SOUND.</h2><p>Formas orgánicas, tipografía de gran formato e ilustraciones lúdicas se encuentran en una composición basada en el contraste.</p></div></article>
+ <article class="vinyl-piece piece-two"><div class="piece-number">02</div><div class="piece-image"><img src="../assets/proyectos/vinyls/vinyl-02.png" alt="Vinyl artwork direction two" loading="lazy"></div><div class="piece-caption"><h2>RHYTHM<br>IN MOTION.</h2><p>El carácter, la textura y el color intenso crean una interpretación más expresiva de la identidad musical.</p></div></article>
+ <article class="vinyl-piece piece-three"><div class="piece-number">03</div><div class="piece-image"><img src="../assets/proyectos/vinyls/vinyl-03.png" alt="Vinyl artwork direction three" loading="lazy"></div><div class="piece-caption"><h2>COLOR<br>FREQUENCY.</h2><p>Las texturas de semitono y las formas gráficas traducen la energía del sonido en un sistema visual contundente.</p></div></article>
+</section>
+
+<section class="vinyl-system">
+ <div class="v-label">03 / EL SISTEMA</div>
+ <h2>UN SONIDO.<br><span>TRES CARAS.</span></h2>
+ <img src="../assets/proyectos/vinyls/vinyl-system.jpg" alt="Overview of the three US3 vinyl design directions" loading="lazy">
+ <p>Las tres direcciones comparten un lenguaje visual y exploran distintas composiciones, paletas y ritmos gráficos.</p>
+</section>
+
+<section class="vinyl-info">
+ <div class="v-section-head"><span>04 / DISEÑO DE INFORMACIÓN</span><span>DETALLES + COMPOSICIÓN</span></div>
+ <div class="info-grid">
+  <figure class="info-large"><img src="../assets/proyectos/vinyls/info-layout-01.png" alt="Information layout detail one" loading="lazy"><figcaption>INFORMACIÓN / 01</figcaption></figure>
+  <figure class="info-small"><img src="../assets/proyectos/vinyls/info-layout-02.png" alt="Information layout detail two" loading="lazy"><figcaption>INFORMACIÓN / 02</figcaption></figure>
+ </div>
+</section>
+
+<section class="vinyl-process">
+ <div class="v-label">05 / LENGUAJE VISUAL</div>
+ <div><h2>COLOR.<br>TYPE.<br><span>TEXTURA.</span></h2><p>Este proyecto explora la traducción visual del sonido a través del universo musical de Us3. Mediante la fusión de elementos analógicos y digitales, la propuesta busca reinterpretar visualmente la relación entre el jazz y el hip-hop, dos lenguajes que convergen a través de la experimentación y el ritmo. 
+Desde un enfoque visual, el proyecto se construye como un sistema en el que el color, la tipografía y la composición funcionan como equivalentes gráficos del sonido. Así, crea una identidad que no solo comunica, sino que también interpreta la esencia musical de la banda.</p></div>
+</section>
+
+<section class="vinyl-end"><p>NOT AN OFFICIAL RELEASE<br>JUST A VISUAL EXPERIMENT.</p><a href="../index.html#work">VOLVER A PROYECTOS ↗</a></section>
+</main>
+<footer class="case-next"><a href="buho-cuervo.html">← Anterior / Búho + Cuervo</a><a href="../index.html#work">Todos los proyectos ↑</a></footer>
+<script>
+(() => {
+ const cursor=document.getElementById('cursor');
+ if(matchMedia('(pointer:fine)').matches){
+  addEventListener('mousemove',e=>{cursor.style.left=e.clientX+'px';cursor.style.top=e.clientY+'px'});
+  document.querySelectorAll('a').forEach(a=>{a.addEventListener('mouseenter',()=>cursor.classList.add('big'));a.addEventListener('mouseleave',()=>cursor.classList.remove('big'))});
+ } else cursor.style.display='none';
+})();
+</script>
+<script src="../js/language.js"></script></body></html>
