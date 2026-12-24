@@ -15,3 +15,47 @@
   .kitten-header .header-note { display: none; }
   .kitten-header .back-link { justify-self: end; }
 }
+
+
+/* Language switch — consistent placement across project detail pages */
+.kitten-header,
+.lobo-header,
+.dessire-header {
+  grid-template-columns: auto minmax(0, 1fr) auto auto !important;
+  column-gap: clamp(10px, 2vw, 24px) !important;
+}
+.kitten-header .header-note,
+.lobo-header .lobo-head-note,
+.dessire-header .dessire-head-note {
+  justify-self: center;
+}
+.kitten-header .language-toggle,
+.lobo-header .language-toggle,
+.dessire-header .language-toggle {
+  justify-self: end;
+  min-width: 42px;
+  white-space: nowrap;
+}
+@media (max-width: 760px) {
+  .kitten-header,
+  .lobo-header,
+  .dessire-header {
+    grid-template-columns: auto minmax(0, 1fr) auto !important;
+    column-gap: 10px !important;
+  }
+  .kitten-header .header-note,
+  .lobo-header .lobo-head-note,
+  .dessire-header .dessire-head-note { display: none !important; }
+  .kitten-header .back-link,
+  .lobo-header .lobo-back,
+  .dessire-header .dessire-back {
+    justify-self: end;
+    white-space: nowrap;
+  }
+  .kitten-header .language-toggle,
+  .lobo-header .language-toggle,
+  .dessire-header .language-toggle {
+    justify-self: end;
+    padding: 8px 9px;
+  }
+}
